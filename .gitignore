@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.idea
+.env
+backend/src/schema.gql
